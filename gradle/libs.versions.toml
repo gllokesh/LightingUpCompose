@@ -1,0 +1,20 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeBom = "2026.12.00"
+# The lighting package only exists in the 1.14.0 alphas; the stable BOM is still on 1.13.x.
+composeLighting = "1.14.0-alpha03"
+activityCompose = "1.13.0"
+
+[libraries]
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui", version.ref = "composeLighting" }
+compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "composeLighting" }
+compose-animation = { module = "androidx.compose.animation:animation", version.ref = "composeLighting" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
